@@ -5,6 +5,7 @@
   if (!root.classList.contains("anim")) return;
   var room = document.querySelector(".room-hero");
   if (!room) return;
+  room.classList.add("started");
 
   function finish() {
     room.classList.add("done", "opened");
