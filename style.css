@@ -136,9 +136,9 @@ footer .brand img{width:26px;height:26px}
 .room .br{right:0;bottom:0;border-left:0;border-top:0;border-radius:0 0 12px 0}
 .room .seed{position:absolute;top:16px;left:16px;width:34px;height:34px;border-radius:9px;background:#8265DC;z-index:2}
 @media (prefers-reduced-motion:no-preference){
-  .room .tl{animation:open-tl 1.1s .15s cubic-bezier(.3,.7,.2,1) both}
-  .room .br{animation:open-br 1.1s .15s cubic-bezier(.3,.7,.2,1) both}
-  .room .seed{animation:seed .5s 1s cubic-bezier(.3,1.6,.5,1) both}
+  .room:not(.room-hero) .tl{animation:open-tl 1.1s .15s cubic-bezier(.3,.7,.2,1) both}
+  .room:not(.room-hero) .br{animation:open-br 1.1s .15s cubic-bezier(.3,.7,.2,1) both}
+  .room:not(.room-hero) .seed{animation:seed .5s 1s cubic-bezier(.3,1.6,.5,1) both}
   @keyframes open-tl{from{transform:translate(26px,26px)}to{transform:none}}
   @keyframes open-br{from{transform:translate(-26px,-26px)}to{transform:none}}
   @keyframes seed{from{transform:scale(0)}to{transform:none}}
@@ -257,3 +257,17 @@ footer .foot-links{display:flex;gap:20px;flex-wrap:wrap}
 
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--white)}
+
+/* hero: the panel opens out of the logo (driven by hero.js) */
+.anim .room-hero .bracket,.anim .room-hero .seed{opacity:0}
+.anim .room-hero .demo{clip-path:inset(50% 50% 50% 50%)}
+.anim .room-hero .demo .obj{animation-name:none;opacity:0}
+.anim .room-hero.opened .demo .obj{animation:land .6s cubic-bezier(.2,.7,.2,1) both}
+.anim .room-hero.opened .demo .obj:nth-of-type(1){animation-delay:.05s}
+.anim .room-hero.opened .demo .obj:nth-of-type(2){animation-delay:.45s}
+.anim .room-hero.opened .demo .obj:nth-of-type(3){animation-delay:.85s}
+.anim .room-hero.done .bracket{opacity:1}
+.anim .room-hero.done .demo{clip-path:none}
+.room .seed{display:none}
+.anim .room-hero .seed{display:block}
+.anim .room-hero.done .seed{display:none}
