@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How MakeRoom's own enquiries run | MakeRoom</title>
+<meta name="description" content="A real automation, explained: how every MakeRoom website enquiry is checked, logged in a tracker and given a draft reply, with nothing sent automatically.">
+<link rel="canonical" href="https://makeroomsystems.co.uk/how-makeroom-runs.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#F9F8F5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MakeRoom">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="How MakeRoom's own enquiries run | MakeRoom">
+<meta property="og:description" content="A real automation, explained: how every MakeRoom website enquiry is checked, logged in a tracker and given a draft reply, with nothing sent automatically.">
+<meta property="og:url" content="https://makeroomsystems.co.uk/how-makeroom-runs.html">
+<meta property="og:image" content="https://makeroomsystems.co.uk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MakeRoom: Take the copying, chasing and re-typing out of your week.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="MakeRoom home"><img src="/mark.png" alt=""><span>MakeRoom<b>.</b></span></a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="/#build">What I build</a></li>
+      <li><a href="/audit.html">Admin audit</a></li>
+      <li><a href="/how-makeroom-runs.html">Case study</a></li>
+      <li><a href="/#questions">Questions</a></li>
+    </ul>
+  </nav>
+  <a class="btn small" href="mailto:lewis@makeroomsystems.co.uk?subject=MakeRoom%20discovery%20enquiry">Email Lewis</a>
+</header>
+<main>
+  <div class="wrap page-hero">
+    <h1>How MakeRoom's own enquiries run</h1>
+    <p class="lead">Before building automations for anyone else, I built one for myself. Every enquiry that comes through this website is logged, checked and given a draft reply without me copying anything. Here's exactly how it works.</p>
+    <ul class="facts">
+      <li>Gmail</li><li>Google Sheets</li><li>Make</li><li>Runs every 15 minutes</li><li>Never sends on its own</li>
+    </ul>
+  </div>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h2>The problem</h2>
+        <p class="prose">An enquiry is the most valuable email a small business gets, and the easiest to lose. It arrives on a busy day, gets read on a phone, and the reply waits until there's time to sit down. Then the details need copying somewhere so nobody forgets to follow up.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Spot the enquiry</h3><p>Make checks my inbox for emails sent with the website's enquiry subject line. Replies to existing conversations and anything I've sent myself are ignored.</p></li>
+        <li><h3>Check it's genuine</h3><p>The sender has to pass Gmail's own authenticity checks. Anything that fails is set aside for me to look at, and gets no reply drafted.</p></li>
+        <li><h3>Make sure it's new</h3><p>Before writing anything, it looks for the email in the tracker, so the same enquiry can never be logged twice.</p></li>
+        <li><h3>Log it in the tracker</h3><p>A new row records when it arrived, who it's from, what they need and its status.</p></li>
+        <li><h3>Draft a reply and wait</h3><p>A personal reply with my signature is saved as a Gmail draft and linked in the tracker. I read it, change what needs changing and send it myself.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What the tracker looks like</h2>
+      <p class="prose">One row per enquiry, filled in automatically. The columns are the real ones; the people are examples.</p>
+      <div class="tracker" style="margin-top:32px">
+        <table>
+          <caption>Example rows. The real sheet also stores the Gmail message and draft IDs it uses for duplicate checks.</caption>
+          <thead><tr><th>Received</th><th>Name</th><th>Summary</th><th>Lead status</th><th>Draft status</th></tr></thead>
+          <tbody>
+            <tr><td>13 Dec, 09:14</td><td>Sam Patel</td><td>About 40 enquiries a week, all copied into a spreadsheet by hand</td><td><span class="pill">New enquiry</span></td><td>Draft created</td></tr>
+            <tr><td>12 Dec, 16:02</td><td>J. Okafor</td><td>Wants quote follow-ups chased automatically</td><td><span class="pill">New enquiry</span></td><td>Draft created</td></tr>
+            <tr><td>12 Dec, 11:40</td><td>Unknown sender</td><td>Sender could not be verified</td><td><span class="pill review">Needs review</span></td><td>No draft</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="rules">
+    <div class="wrap">
+      <h2>The safeguards built in</h2>
+      <ul class="checks" style="margin-top:40px">
+        <li><strong>Nothing is ever sent automatically</strong>Every reply is a draft until a person reads it and presses send.</li>
+        <li><strong>Doubtful emails get a person, not a reply</strong>Anything that fails the sender checks is marked "Needs review" with no draft.</li>
+        <li><strong>No double entries</strong>Each email's ID is checked against the tracker before anything is written.</li>
+        <li><strong>Tested before it went live</strong>It was run against test enquiries before it was trusted with real ones.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div><h2>Not every automation needs AI</h2></div>
+      <div>
+        <p class="quote-ai">This one doesn't use AI at all. The enquiry already says who it's from and what they need, so simple rules do the job reliably and cost almost nothing to run.</p>
+        <p class="prose">I use AI where it genuinely helps, like summarising a long message or pulling details out of a messy one. Choosing the simplest thing that works is part of the job.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div><h2>What this could look like for you</h2></div>
+      <div>
+        <p class="prose" style="margin-top:0">The same pattern works wherever enquiries arrive: property portals, job boards, shop contact forms or a shared inbox. Swap the spreadsheet for your CRM, add a step that suggests viewing times or pulls prices from your list, and keep the same rule that a person approves what goes out.</p>
+        <div class="actions" style="margin-top:32px">
+          <a class="btn" href="mailto:lewis@makeroomsystems.co.uk?subject=MakeRoom%20discovery%20enquiry">Email me about your enquiries</a>
+          <a class="link" href="/audit.html">Try the admin audit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="MakeRoom home"><img src="/mark.png" alt=""><span>MakeRoom<b>.</b></span></a>
+    <span>Less admin. More ambition.</span>
+    <span>© 2026 MakeRoom</span>
+    <span class="foot-links"><a href="/audit.html">Admin audit</a><a href="/how-makeroom-runs.html">Case study</a><a href="/privacy.html">Privacy notice</a></span>
+  </div>
+</footer>
+</body>
+</html>

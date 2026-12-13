@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The two-minute admin audit | MakeRoom</title>
+<meta name="description" content="Pick your type of business and how busy you are to see the three admin jobs most worth automating, and roughly how much time they take now.">
+<link rel="canonical" href="https://makeroomsystems.co.uk/audit.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#F9F8F5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MakeRoom">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="The two-minute admin audit | MakeRoom">
+<meta property="og:description" content="Pick your type of business and how busy you are to see the three admin jobs most worth automating, and roughly how much time they take now.">
+<meta property="og:url" content="https://makeroomsystems.co.uk/audit.html">
+<meta property="og:image" content="https://makeroomsystems.co.uk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MakeRoom: Take the copying, chasing and re-typing out of your week.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="MakeRoom home"><img src="/mark.png" alt=""><span>MakeRoom<b>.</b></span></a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="/#build">What I build</a></li>
+      <li><a href="/audit.html">Admin audit</a></li>
+      <li><a href="/how-makeroom-runs.html">Case study</a></li>
+      <li><a href="/#questions">Questions</a></li>
+    </ul>
+  </nav>
+  <a class="btn small" href="mailto:lewis@makeroomsystems.co.uk?subject=MakeRoom%20discovery%20enquiry">Email Lewis</a>
+</header>
+<main>
+  <div class="wrap page-hero">
+    <h1>The two-minute admin audit</h1>
+    <p class="lead">Tell me roughly what your business does and how busy your inbox is. You'll see the three jobs I'd look at automating first and a rough idea of the time involved. Everything stays in your browser; nothing is sent anywhere unless you choose to email me.</p>
+  </div>
+
+  <section style="border-top:0;padding-top:0">
+    <div class="wrap audit">
+      <form id="audit" onsubmit="return false">
+        <fieldset>
+          <legend>What kind of business are you?</legend>
+          <div class="choices">
+<label><input type="radio" name="type" value="estate" checked><span>Estate or letting agent</span></label>
+<label><input type="radio" name="type" value="recruit"><span>Recruiter</span></label>
+<label><input type="radio" name="type" value="shop"><span>Online shop</span></label>
+<label><input type="radio" name="type" value="trades"><span>Trades or construction</span></label>
+<label><input type="radio" name="type" value="pro"><span>Professional services</span></label>
+<label><input type="radio" name="type" value="other"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>How busy does it get?</legend>
+          <div class="range">
+            <label for="volume">New enquiries, orders or applications a week <output id="volumeOut" for="volume">30</output></label>
+            <input id="volume" type="range" min="5" max="200" step="5" value="30">
+          </div>
+          <div class="range">
+            <label for="minutes">Minutes each one takes to log and reply to <output id="minutesOut" for="minutes">8</output></label>
+            <input id="minutes" type="range" min="2" max="30" step="1" value="8">
+          </div>
+          <div class="range">
+            <label for="chase">Hours a week spent chasing quotes, invoices or replies <output id="chaseOut" for="chase">2</output></label>
+            <input id="chase" type="range" min="0" max="15" step="1" value="2">
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="result" aria-live="polite">
+        <div class="room">
+          <span class="bracket tl" aria-hidden="true"></span><span class="bracket br" aria-hidden="true"></span><span class="seed" aria-hidden="true"></span>
+          <div class="card">
+            <h2 id="resultTitle">Where I'd start</h2>
+            <ol id="jobs"></ol>
+            <div class="hours">
+              <b id="hours">0 hours</b>
+              <small>a month currently spent on these jobs, based on your numbers. A rough guide, not a promise of savings.</small>
+            </div>
+            <a class="btn" id="send" href="mailto:lewis@makeroomsystems.co.uk?subject=MakeRoom%20discovery%20enquiry">Email me these results</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="MakeRoom home"><img src="/mark.png" alt=""><span>MakeRoom<b>.</b></span></a>
+    <span>Less admin. More ambition.</span>
+    <span>© 2026 MakeRoom</span>
+    <span class="foot-links"><a href="/audit.html">Admin audit</a><a href="/how-makeroom-runs.html">Case study</a><a href="/privacy.html">Privacy notice</a></span>
+  </div>
+</footer>
+<script src="/audit.js" defer></script>
+</body>
+</html>
