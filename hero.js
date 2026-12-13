@@ -17,8 +17,6 @@
     var W = room.clientWidth, H = room.clientHeight;
     var pad = parseFloat(cs.paddingLeft);
     var b = parseFloat(getComputedStyle(tl).borderTopWidth);
-    var sc = getComputedStyle(seed);
-    var sTop = parseFloat(sc.top), sLeft = parseFloat(sc.left), sSize = parseFloat(sc.width);
 
     // Logo drawn in a 400-unit box: brackets 56 units thick, square 90 units.
     var L = Math.min(Math.min(W, H) * 0.46, 240);
@@ -42,7 +40,9 @@
       borderBottomWidth: b + "px", borderRightWidth: b + "px", borderBottomRightRadius: "12px" };
 
     var seedFrom = { left: px(155) + "px", top: py(155) + "px", width: 90 * k + "px", height: 90 * k + "px", borderRadius: 22 * k + "px" };
-    var seedTo = { left: sLeft + "px", top: sTop + "px", width: sSize + "px", height: sSize + "px", borderRadius: "9px" };
+    // The square grows into the panel and fades into its lavender.
+    var dW = demo.offsetWidth, dH = demo.offsetHeight;
+    var seedTo = { left: pad + "px", top: pad + "px", width: dW + "px", height: dH + "px", borderRadius: "24px" };
 
     function frames(from, to) {
       var a = Object.assign({ opacity: 0, transform: "scale(.92)", offset: hold[0] }, from);
@@ -62,7 +62,15 @@
     var anims = [
       tl.animate(frames(tlFrom, tlTo), opts),
       br.animate(frames(brFrom, brTo), opts),
-      seed.animate(frames(seedFrom, seedTo), opts),
+      seed.animate([
+        Object.assign({ opacity: 0, transform: "scale(.92)", offset: 0 }, seedFrom),
+        Object.assign({ opacity: 1, transform: "none", offset: hold[1] }, seedFrom),
+        Object.assign({ opacity: 1, transform: "none", offset: hold[2], easing: ease }, seedFrom),
+        Object.assign({ opacity: 0.55, transform: "none", offset: 0.7, easing: ease }, {
+          left: (px(155) + pad) / 2 + "px", top: (py(155) + pad) / 2 + "px",
+          width: (90 * k + dW) / 2 + "px", height: (90 * k + dH) / 2 + "px", borderRadius: "20px" }),
+        Object.assign({ opacity: 0, transform: "none", offset: 1 }, seedTo)
+      ], opts),
       demo.animate([
         { clipPath: clipFrom, offset: 0 },
         { clipPath: clipFrom, offset: 0.5, easing: ease },
