@@ -284,3 +284,43 @@ footer .foot-co{flex-basis:100%;margin:0;font-size:13px;line-height:1.5}
 .sort-key span{display:flex;align-items:center;gap:9px}
 .sort-key i{display:block;width:16px;height:16px;border-radius:4px}
 @media (prefers-reduced-motion:reduce){.sort-cap span,.sort-key{transition:none}}
+
+/* conversion pass: offer line, prices, CertVero */
+.offer-line{margin-top:22px;font-size:15.5px}
+.offer-line a{text-decoration:none;color:var(--ink-soft);border-bottom:2px solid var(--lav);padding-bottom:2px}
+.offer-line a:hover{border-color:var(--purple);color:var(--ink)}
+.offer-line strong{color:var(--ink)}
+.founding{margin-top:36px;max-width:44em;background:var(--ink);color:#E6E0F7;border-radius:14px;padding:18px 22px;font-size:17px;line-height:1.55}
+.founding strong{color:var(--white)}
+.plans{margin-top:40px;border-top:1px solid var(--ink)}
+.plan{display:grid;grid-template-columns:.75fr 1.35fr .7fr;gap:40px;padding:32px 0;border-bottom:1px solid var(--rule);align-items:start}
+.plan .live{font-size:14.5px;color:var(--ink-soft);margin-top:6px}
+.plan-what>p:first-child{color:var(--ink-soft)}
+.plan-what .eg{margin-top:14px}
+.plan-price .now{font-size:16px;color:var(--ink-soft)}
+.plan-price .now b{font-size:36px;letter-spacing:-.03em;color:var(--ink);margin-right:4px}
+.plan-price .was{font-size:14px;color:var(--ink-soft);text-decoration:line-through;text-decoration-color:#8D889B}
+.plan-price .care{margin-top:8px;font-weight:700}
+.plan-all{background:var(--lav-wash);border-radius:18px;border-bottom:0;padding:32px 28px;margin:16px -28px 0}
+.plan-notes{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:56px}
+.plan-notes h3{font-size:20px}
+.plan-notes h3+p,.plan-notes h3+ul{margin-top:12px}
+.plan-notes p{color:var(--ink-soft);margin-top:14px;max-width:34em}
+.plan-notes p+h3{margin-top:30px}
+.ticks{list-style:none}
+.ticks li{position:relative;padding:8px 0 8px 30px;line-height:1.5}
+.ticks li:before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;border-radius:5px;background:var(--lav)}
+.plan-notes .vat{font-size:14.5px}
+.sister{background:var(--lav-wash)}
+.sister-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:end}
+.sister-cta p{margin-bottom:16px}
+@media (max-width:960px){
+  .plan{grid-template-columns:1fr 1fr;gap:16px 32px}
+  .plan>div:first-child{grid-column:1/-1}
+  .plan-notes,.sister-grid{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:640px){
+  .plan{grid-template-columns:1fr}
+  .plan-all{margin:16px -12px 0;padding:24px 16px}
+  .founding{font-size:16px}
+}
