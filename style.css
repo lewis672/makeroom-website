@@ -324,3 +324,18 @@ footer .foot-co{flex-basis:100%;margin:0;font-size:13px;line-height:1.5}
   .plan-all{margin:16px -12px 0;padding:24px 16px}
   .founding{font-size:16px}
 }
+
+.enquiry{max-width:640px;margin-top:48px;display:grid;gap:18px}
+.enquiry h3{margin:0;font-size:24px}
+.enquiry .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.enquiry label{display:grid;gap:6px;font-weight:700;font-size:16px}
+.enquiry .opt{font-weight:400;color:#3A3350}
+.enquiry input,.enquiry textarea{font:inherit;font-size:17px;font-weight:400;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:10px;padding:12px 14px;width:100%;box-sizing:border-box}
+.enquiry textarea{resize:vertical;min-height:130px}
+.enquiry input:focus-visible,.enquiry textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.enquiry .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.enquiry .btn{justify-self:start;border:0;cursor:pointer;font-family:inherit}
+.enquiry .btn[disabled]{opacity:.6;cursor:default}
+.enquiry .status{margin:0;font-weight:700;min-height:1.6em}
+.enquiry .status.err{color:#9B1C1C}
+@media (max-width:640px){.enquiry .row{grid-template-columns:1fr}}
