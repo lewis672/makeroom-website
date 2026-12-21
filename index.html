@@ -269,12 +269,24 @@
     <div class="wrap">
       <div class="frame">
       <h2>Tell me what's eating your week.</h2>
-      <p class="prose">Book a free 30-minute call, with evening slots, or email me a few lines about your business and the job you'd most like to stop doing. I'll reply myself.</p>
+      <p class="prose">Book a free 30-minute call, with evening slots, or send a few lines below about your business and the job you'd most like to stop doing. I'll reply myself.</p>
       <div class="actions">
         <a class="btn" href="https://calendar.app.google/g3ooQGKGnUyrayfR6" target="_blank" rel="noopener">Book a free call</a>
         <a class="btn ghost" href="mailto:lewis@makeroomsystems.co.uk?subject=MakeRoom%20discovery%20enquiry">Email Lewis</a>
       </div>
       </div>
+      <form class="enquiry" id="enquiry" novalidate>
+        <h3>Or send me a message</h3>
+        <div class="row">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="100"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <label><span>Business <span class="opt">(optional)</span></span><input name="company" autocomplete="organization" maxlength="150"></label>
+        <label>What's taking up your time?<textarea name="message" rows="5" required maxlength="3000" placeholder="For example: we get 20 enquiries a week from Rightmove and it takes an hour a day to reply."></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
       <div class="contact-details">
         <a href="mailto:lewis@makeroomsystems.co.uk?subject=MakeRoom%20discovery%20enquiry">lewis@makeroomsystems.co.uk</a>
         <a href="tel:+447460310130">07460 310130</a>
@@ -297,5 +309,6 @@
 
 <script src="/hero.js" defer></script>
 <script src="/sort.js" defer></script>
+<script src="/enquiry.js" defer></script>
 </body>
 </html>
