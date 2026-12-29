@@ -1,5 +1,5 @@
-@font-face{font-family:Manrope;src:url(/manrope.ttf);font-weight:400;font-display:swap}
-@font-face{font-family:Manrope;src:url(/manrope-bold.ttf);font-weight:700 900;font-display:swap}
+@font-face{font-family:Manrope;src:url(/manrope.woff2) format("woff2"),url(/manrope.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(/manrope-bold.woff2) format("woff2"),url(/manrope-bold.ttf) format("truetype");font-weight:700 900;font-display:swap}
 
 :root{
   --paper:#F9F8F5;
@@ -431,7 +431,7 @@ footer .foot-co{flex-basis:100%;margin:0;font-size:13px;line-height:1.5}
 .b-h{font-size:12.5cqw;line-height:.98;margin-top:14cqw;font-style:italic;letter-spacing:-.02em}
 .b-sub{font-family:Manrope,sans-serif;font-size:4.2cqw;line-height:1.45;margin-top:5cqw;color:#8A4C3A;max-width:20em}
 .b-row{display:flex;gap:3cqw;margin-top:7cqw;font-family:Manrope,sans-serif}
-.b-pill{background:#E86F5A;color:#fff;font-weight:800;font-size:4cqw;padding:2.2cqw 4.4cqw;border-radius:999px}
+.b-pill{background:#B9472F;color:#fff;font-weight:800;font-size:4cqw;padding:2.2cqw 4.4cqw;border-radius:999px}
 .b-pill.b-alt{background:transparent;color:#5B2A1E;border:2px solid #E5B9A8}
 .b-blobs i{position:absolute;border-radius:50%}
 .b-blobs i:nth-child(1){width:46cqw;height:46cqw;right:-12cqw;bottom:-10cqw;background:#F6C9B0}
@@ -453,7 +453,7 @@ footer .foot-co{flex-basis:100%;margin:0;font-size:13px;line-height:1.5}
 .s-h{font-size:15cqw;line-height:.95;margin-top:13cqw;letter-spacing:-.03em}
 .s-h em{color:#A6765A}
 .s-list{display:grid;grid-template-columns:1fr auto;gap:2.6cqw 4cqw;margin-top:10cqw;font-family:Manrope,sans-serif;font-size:4.2cqw;border-top:1px solid #BDB3A6;padding-top:5cqw}
-.s-list span:nth-child(even){color:#7A6E64}
+.s-list span:nth-child(even){color:#5F544B}
 .s-book{position:absolute;left:7%;bottom:6%;background:#2B2724;color:#E9E4DC;font-family:Manrope,sans-serif;font-weight:800;font-size:4cqw;padding:2.6cqw 5cqw;border-radius:999px}
 
 @media (max-width:980px){.ex-grid{grid-template-columns:1fr;max-width:460px;gap:44px}}
@@ -511,3 +511,29 @@ footer .foot-co{flex-basis:100%;margin:0;font-size:13px;line-height:1.5}
 .foot-areas{flex-basis:100%;font-size:14px;color:var(--ink-soft)}
 .foot-areas a{color:var(--ink-soft);margin-right:16px}
 @media (max-width:860px){.lp-grid{grid-template-columns:1fr;gap:24px}.lp-compare{grid-template-columns:1fr}.lp-sec{padding:64px 0}}
+/* skip link + mobile menu */
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--ink);color:var(--white);padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+.menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:0;background:transparent;box-shadow:inset 0 0 0 2px var(--rule);font:inherit;font-weight:700;font-size:15px;color:var(--ink);cursor:pointer}
+.menu-btn i,.menu-btn i:before,.menu-btn i:after{display:block;width:16px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .2s}
+.menu-btn i:before,.menu-btn i:after{content:"";position:absolute;left:0}
+.menu-btn i:before{top:-5px}.menu-btn i:after{top:5px}
+.nav.open .menu-btn i{background:transparent}
+.nav.open .menu-btn i:before{transform:translateY(5px) rotate(45deg)}
+.nav.open .menu-btn i:after{transform:translateY(-5px) rotate(-45deg)}
+:focus-visible{outline:3px solid #8265DC;outline-offset:3px}
+@media (max-width:640px){
+  .nav{flex-wrap:wrap;gap:12px;position:relative}
+  .nav .brand{margin-right:auto}
+  .menu-btn{display:inline-flex;order:3}
+  .nav>.btn{order:2}
+  .nav .brand{font-size:21px;gap:9px}.nav .brand img{width:26px;height:26px}
+  .nav>.btn.small{padding:0 16px;min-height:42px;font-size:14.5px}
+  .nav>nav{order:4;flex-basis:100%}
+  .nav.open ul{display:grid;gap:0;font-size:18px;border-top:1px solid var(--rule);margin-top:6px}
+  .nav.open ul a{display:block;padding:14px 2px;border-bottom:1px solid var(--rule);color:var(--ink)}
+}
+@media (max-width:440px){.menu-btn span{display:none}.menu-btn{width:44px;padding:0;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.menu-btn i,.menu-btn i:before,.menu-btn i:after{transition:none}}
+.hero-who{margin-top:10px;font-size:15.5px;color:var(--ink-soft)}
+.form-next{font-size:14.5px;color:var(--ink-soft);margin-top:12px;max-width:34em}
