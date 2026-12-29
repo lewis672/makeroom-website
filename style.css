@@ -339,3 +339,25 @@ footer .foot-co{flex-basis:100%;margin:0;font-size:13px;line-height:1.5}
 .enquiry .status{margin:0;font-weight:700;min-height:1.6em}
 .enquiry .status.err{color:#9B1C1C}
 @media (max-width:640px){.enquiry .row{grid-template-columns:1fr}}
+
+.demo .site{padding:0;overflow:hidden}
+.site .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#E7E3F2;font-size:12px;font-weight:700;color:var(--ink-soft)}
+.site .bar i{width:8px;height:8px;border-radius:50%;background:#C9C2DC;display:block}
+.site .bar span{margin-left:8px}
+.old-body{padding:12px 14px;background:#F2F2F2;font-family:"Times New Roman",Times,serif;color:#333}
+.old-body p{margin:0}
+.old-logo{font-size:15px;font-weight:700;color:#1F3F8A;letter-spacing:.06em}
+.old-nav{font-size:11px;color:#1F3F8A;text-decoration:underline;margin:6px 0 8px!important}
+.old-text{font-size:12px;line-height:1.35}
+.old-btn{display:inline-block;margin-top:8px!important;font-size:11px;background:#d9d9d9;border:1px solid #999;padding:2px 8px}
+.new-body{padding:16px 18px 18px;background:var(--ink);color:var(--white)}
+.demo .new-body p{margin:0;color:var(--white)}
+.demo .new-body .new-logo{opacity:.8}
+.demo .new-body .new-stars{color:var(--lav)}
+.demo .new-body .new-btn{color:var(--ink)}
+.demo .old-body p{color:#333}
+.demo .old-body .old-logo,.demo .old-body .old-nav{color:#1F3F8A}
+.new-logo{font-weight:800;font-size:13px;letter-spacing:-.01em;opacity:.85}
+.new-h{font-size:21px;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:10px 0 8px!important;max-width:15em}
+.new-stars{font-size:12px;color:var(--lav)}
+.new-btn{display:inline-block;margin-top:12px!important;background:var(--lav);color:var(--ink);font-weight:800;font-size:12px;padding:7px 14px;border-radius:999px}
