@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free website health check | MakeRoom</title>
+<meta name="description" content="Check your business website in 10 seconds: phone-friendliness, speed, security, Google basics and more. Free, instant and no sign-up.">
+<link rel="canonical" href="https://makeroomsystems.co.uk/check.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#F9F8F5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MakeRoom">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Free website health check | MakeRoom">
+<meta property="og:description" content="Check your business website in 10 seconds: phone-friendliness, speed, security, Google basics and more. Free, instant and no sign-up.">
+<meta property="og:url" content="https://makeroomsystems.co.uk/check.html">
+<meta property="og:image" content="https://makeroomsystems.co.uk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MakeRoom: Your new website, built before you pay.">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{if(matchMedia("(prefers-reduced-motion: no-preference)").matches&&"animate" in document.documentElement)document.documentElement.classList.add("anim")}catch(e){}setTimeout(function(){var r=document.querySelector(".room-hero");if(!r||!r.classList.contains("started"))document.documentElement.classList.remove("anim")},2500)</script>
+<link rel="stylesheet" href="/style.css?v=c04dfd6">
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="MakeRoom home"><img src="/mark.png" alt=""><span>MakeRoom<b>.</b></span></a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="/#examples">Examples</a></li>
+      <li><a href="/#how">How it works</a></li>
+      <li><a href="/#pricing">Prices</a></li>
+      <li><a href="/#automation">Automation</a></li>
+      <li><a href="/#questions">Questions</a></li>
+    </ul>
+  </nav>
+  <a class="btn small" href="/#contact">Free preview</a>
+</header>
+<main>
+  <div class="wrap check-hero">
+    <h1>How's your website doing?</h1>
+    <p class="lead">Type in your web address for an instant check of the things that cost local businesses enquiries: phones, speed, security, reviews and the basics Google needs. Free, and no sign-up.</p>
+    <form class="check-form" id="checkForm" novalidate>
+      <label for="site" class="sr">Your web address</label>
+      <input id="site" name="site" type="text" inputmode="url" autocomplete="url" placeholder="www.yourbusiness.co.uk" maxlength="200" required>
+      <button class="btn" type="submit">Check my site</button>
+    </form>
+    <p class="check-status" id="checkStatus" role="status" aria-live="polite"></p>
+  </div>
+
+  <section class="check-results" id="results" hidden>
+    <div class="wrap">
+      <div class="score-row">
+        <div class="score" id="scoreBox"><b id="scoreNum">0</b><span>out of 100</span></div>
+        <div><h2 id="verdict"></h2><p class="prose" id="verdictSub"></p></div>
+      </div>
+      <ul class="check-list" id="checkList"></ul>
+      <p class="check-note">An automatic check of your homepage. It can't see everything, like how good your photos are or how easy you are to contact, but it catches the problems that most often lose people.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" hidden>
+    <div class="wrap">
+      <div class="frame">
+      <h2>Want these fixed? I'll build your new homepage free.</h2>
+      <p class="prose">I'll design a new homepage for your business that fixes everything above, and send you a link to look at. If you like it, it goes live for £39 a month. If not, you owe nothing.</p>
+      </div>
+      <form class="enquiry" id="enquiry" novalidate>
+        <h3>Your free preview</h3>
+        <div class="row">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="100"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <label>Business name<input name="company" autocomplete="organization" maxlength="150" required></label>
+        <label><span>Current website</span><input name="site" type="url" inputmode="url" maxlength="200"></label>
+        <label><span>Anything I should know? <span class="opt">(optional)</span></span><textarea name="message" rows="3" maxlength="3000"></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn" type="submit">Send me my preview</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="small-print">Please don't include passwords or sensitive personal information. Read the <a class="link" href="/privacy.html">privacy notice</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="MakeRoom home"><img src="/mark.png" alt=""><span>MakeRoom<b>.</b></span></a>
+    <span>Less admin. More ambition.</span>
+    <span>© 2026 MakeRoom Systems Ltd</span>
+    <span class="foot-links"><a href="/audit.html">Admin audit</a><a href="/how-makeroom-runs.html">Case study</a><a href="/privacy.html">Privacy notice</a></span>
+    <p class="foot-co">MakeRoom Systems Ltd. Registered in England and Wales, company number 17648364. Registered office: 384a New Hey Road, Huddersfield, HD3 4GP.</p>
+  </div>
+</footer>
+<script src="/check.js?v=96e90ab" defer></script>
+<script src="/enquiry.js?v=96e90ab" defer></script>
+</body>
+</html>
