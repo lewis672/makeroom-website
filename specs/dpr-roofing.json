@@ -1,0 +1,108 @@
+{
+ "name": "DPR Roofing",
+ "trade": "roofing",
+ "logo": [
+  "DPR",
+  " Roofing"
+ ],
+ "tel": "+448004587751",
+ "tel_display": "0800 458 7751",
+ "email": "info@dprroofing.co.uk",
+ "kicker": "Wakefield roofers since 1989",
+ "headline": "Roofing done by our own team, never subcontracted.",
+ "lead": "From flat roofs and chimneys to guttering and emergency repairs, DPR has been fixing roofs across West Yorkshire since 1989, with 14 vans on the road and no subcontract labour.",
+ "cta": "Get a free roof quote",
+ "rating": "5.0",
+ "review_count": "7",
+ "review_source": "Which? Trusted Traders",
+ "services_title": "Our roofing services",
+ "services_sub": "Domestic roofing across Wakefield, Huddersfield and Leeds.",
+ "services": [
+  [
+   "Flat roofing",
+   "GRP fibreglass and EPDM rubber roofs that last."
+  ],
+  [
+   "Emergency repairs",
+   "Leaks and storm damage made safe quickly."
+  ],
+  [
+   "Chimneys and lead work",
+   "Repairs, rebuilding and new flashing."
+  ],
+  [
+   "Roofline",
+   "Guttering, fascias and soffits replaced."
+  ],
+  [
+   "Roof lights",
+   "Skylights and roof windows fitted."
+  ],
+  [
+   "Cladding",
+   "Cladding supplied and installed."
+  ]
+ ],
+ "reviews_title": "What customers say",
+ "reviews": [
+  {
+   "text": "Professional service from start to finish.",
+   "by": "Customer in South Yorkshire, GRP bay roof repair"
+  },
+  {
+   "text": "Very prompt and efficient and the work was done to an excellent standard.",
+   "by": "Roof tile repairs on a rental property"
+  },
+  {
+   "text": "The work was completed on time.",
+   "by": "Mr C Moorhouse, soffits and downpipes"
+  }
+ ],
+ "steps_title": "How it works",
+ "steps": [
+  [
+   "Free survey",
+   "We look at the roof and tell you what it needs."
+  ],
+  [
+   "Written quote",
+   "A clear price before any work is booked."
+  ],
+  [
+   "Our own team",
+   "Our roofers do the job, start to finish."
+  ]
+ ],
+ "trust": [
+  "Trading since 1989",
+  "Which? Trusted Trader",
+  "No subcontractors",
+  "Free quotes"
+ ],
+ "cta_title": "Problem with your roof?",
+ "areas": [
+  "Wakefield",
+  "Huddersfield",
+  "Holmfirth",
+  "Penistone",
+  "Leeds"
+ ],
+ "legal": "DPR Roofing",
+ "address": "Thornes Moor Road, Wakefield WF2",
+ "since": "1989",
+ "urgent": "Roof leaking?",
+ "stats": [
+  [
+   "1989",
+   "trading since"
+  ],
+  [
+   "14",
+   "vans on the road"
+  ],
+  [
+   "0",
+   "subcontractors"
+  ]
+ ]
+}

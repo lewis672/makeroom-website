@@ -1,0 +1,109 @@
+{
+ "name": "JTS Electrical",
+ "trade": "electric",
+ "logo": [
+  "JTS",
+  " Electrical"
+ ],
+ "tel": "+441134360467",
+ "tel_display": "0113 436 0467",
+ "email": "info@jts-electrical.net",
+ "kicker": "Family-run electricians in Pudsey, Leeds",
+ "headline": "Electrical work done safely, neatly and properly certified.",
+ "lead": "From rewires and consumer units to EV chargers and landlord certificates, JTS has been looking after homes and businesses across Leeds for more than 10 years.",
+ "cta": "Get a free quote",
+ "rating": "5.0",
+ "review_count": "34",
+ "review_source": "Which? Trusted Traders",
+ "services_title": "What we do",
+ "services_sub": "Domestic, commercial and industrial electrical work across Leeds.",
+ "services": [
+  [
+   "Rewires and consumer units",
+   "Full and partial rewires, fuse board upgrades and earthing."
+  ],
+  [
+   "EICRs and landlord certificates",
+   "Electrical condition reports, PAT testing and certification."
+  ],
+  [
+   "EV chargers",
+   "Home car charging points supplied and fitted."
+  ],
+  [
+   "Lighting and sockets",
+   "New circuits, indoor and outdoor lighting, extra sockets."
+  ],
+  [
+   "Fire safety",
+   "Smoke and heat alarms and surge protection."
+  ],
+  [
+   "Commercial work",
+   "Three-phase, distribution boards and emergency lighting."
+  ]
+ ],
+ "reviews_title": "What customers say",
+ "reviews": [
+  {
+   "text": "Highly recommend JTS, outstanding service and professional throughout.",
+   "by": "David Nelson, Google review"
+  },
+  {
+   "text": "He's professional, friendly and always carries out the work to a high standard.",
+   "by": "Linda Vu, Google review"
+  },
+  {
+   "text": "I'm extremely pleased with the whole experience.",
+   "by": "Aidan Kitchen, Google review"
+  }
+ ],
+ "steps_title": "How it works",
+ "steps": [
+  [
+   "Call or send a message",
+   "Tell us what you need doing."
+  ],
+  [
+   "Clear quote",
+   "A straightforward price before any work starts."
+  ],
+  [
+   "Done and certified",
+   "Safe, tidy work with the right certificates."
+  ]
+ ],
+ "trust": [
+  "NAPIT registered",
+  "Which? Trusted Trader",
+  "CHAS accredited",
+  "10+ years"
+ ],
+ "cta_title": "Need an electrician in Leeds?",
+ "areas": [
+  "Pudsey",
+  "Farsley",
+  "Horsforth",
+  "Rawdon",
+  "Guiseley",
+  "Bramley",
+  "Morley",
+  "Roundhay"
+ ],
+ "legal": "JTS Electrical Limited",
+ "address": "Pudsey, Leeds",
+ "stats": [
+  [
+   "10+",
+   "years in business"
+  ],
+  [
+   "34",
+   "Which? reviews, rated 5.0"
+  ],
+  [
+   "NAPIT",
+   "registered electricians"
+  ]
+ ]
+}

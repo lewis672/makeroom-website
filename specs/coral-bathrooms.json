@@ -1,0 +1,107 @@
+{
+ "name": "Coral Bathrooms & Kitchens",
+ "trade": "bathroom",
+ "logo": [
+  "Coral",
+  "."
+ ],
+ "tel": "+441132610823",
+ "tel_display": "0113 261 0823",
+ "email": "info@coralbathrooms.com",
+ "kicker": "Family-run in Alwoodley, Leeds",
+ "headline": "Bathrooms designed, fitted and finished by one trusted team.",
+ "lead": "From the first design visit to the last tile, Daniel and the Coral team handle the plumbing, plastering, tiling and electrics, so you deal with one company from start to finish.",
+ "cta": "Book a free design visit",
+ "rating": "4.9",
+ "review_count": "73",
+ "services_title": "Everything for your new bathroom",
+ "services_sub": "Full design, supply and installation, with all trades done by our own experienced fitters.",
+ "services": [
+  [
+   "Full bathroom renovations",
+   "Stripped out and rebuilt, with plumbing, plastering, electrics and tiling all handled."
+  ],
+  [
+   "Wet rooms and walk-in showers",
+   "Level-access showers and fully tanked wet rooms, built to last."
+  ],
+  [
+   "Access and mobility bathrooms",
+   "Safer, easier bathrooms designed around how you live."
+  ],
+  [
+   "En-suites and cloakrooms",
+   "Clever layouts that make the most of smaller spaces."
+  ],
+  [
+   "Tiling",
+   "Precise tiling, from simple splashbacks to feature walls."
+  ],
+  [
+   "Kitchens",
+   "Kitchen fitting with the same care and attention to detail."
+  ]
+ ],
+ "reviews_title": "Why customers come back to Coral",
+ "reviews": [
+  {
+   "text": "Daniel handled everything with professionalism, calmness and real attention to detail.",
+   "by": "Aleena R, full bathroom renovation"
+  },
+  {
+   "text": "Coral replaced our en suite 4 years ago and we were so delighted then, we knew who we would want when it came to updating the main bathroom.",
+   "by": "Debbie T, main bathroom"
+  },
+  {
+   "text": "Daniel organised everything exceptionally well, making sure all parts were delivered on time and the fit went to schedule.",
+   "by": "Lisa W, downstairs bathroom"
+  }
+ ],
+ "steps_title": "How your new bathroom comes together",
+ "steps": [
+  [
+   "Free design visit",
+   "We visit, measure up and talk through what you'd like, with no obligation."
+  ],
+  [
+   "Your design and quote",
+   "You get a clear design and a written quote before anything is booked."
+  ],
+  [
+   "One team fits it",
+   "Our own fitters handle every trade and keep you updated throughout."
+  ]
+ ],
+ "trust": [
+  "Fully insured",
+  "Family-run",
+  "Free survey and quote",
+  "All trades in-house"
+ ],
+ "cta_title": "Ready for a bathroom you'll love?",
+ "areas": [
+  "Leeds",
+  "Adel",
+  "Alwoodley",
+  "Crossgates",
+  "Pudsey",
+  "Harrogate",
+  "Wetherby"
+ ],
+ "legal": "Coral Bathrooms Limited",
+ "address": "Alwoodley, Leeds LS17",
+ "stats": [
+  [
+   "73",
+   "Google reviews"
+  ],
+  [
+   "4.9",
+   "average rating"
+  ],
+  [
+   "1",
+   "team for every trade"
+  ]
+ ]
+}

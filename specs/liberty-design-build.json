@@ -1,0 +1,96 @@
+{
+ "name": "Liberty Design & Build",
+ "trade": "builder",
+ "logo": [
+  "Liberty",
+  "."
+ ],
+ "tel": "+447982615085",
+ "tel_display": "07982 615085",
+ "email": "",
+ "kicker": "Family-run builders in Bingley, 25+ years",
+ "headline": "Extensions, lofts and renovations, built by one family firm.",
+ "lead": "From kitchen extensions and loft conversions to structural work, roofing and driveways, Liberty has been building and renovating homes across West and North Yorkshire for more than 25 years.",
+ "cta": "Book a free visit",
+ "rating": "5.0",
+ "review_count": "26",
+ "review_source": "Which? Trusted Traders",
+ "services_title": "What we build",
+ "services_sub": "Everything from a new wall to a whole-house renovation.",
+ "services": [
+  [
+   "Extensions",
+   "Single and two-storey extensions, start to finish."
+  ],
+  [
+   "Loft and garage conversions",
+   "Dormers and conversions that add real space."
+  ],
+  [
+   "Renovations",
+   "Full renovations, kitchens and bathrooms."
+  ],
+  [
+   "Structural work",
+   "Wall removal and structural repairs."
+  ],
+  [
+   "Roofing and rendering",
+   "Repairs, GRP flat roofs, rendering and insulation."
+  ],
+  [
+   "Outside",
+   "Driveways, patios, decking, fencing and walls."
+  ]
+ ],
+ "reviews_title": "Trusted locally",
+ "reviews": [],
+ "steps_title": "How it works",
+ "steps": [
+  [
+   "Free visit",
+   "We come round and talk through your plans."
+  ],
+  [
+   "Clear quote",
+   "A written quote before anything starts."
+  ],
+  [
+   "Built properly",
+   "Our team builds it and keeps you updated."
+  ]
+ ],
+ "trust": [
+  "Family-run",
+  "25+ years",
+  "Which? Trusted Trader",
+  "Free quotes"
+ ],
+ "cta_title": "Planning an extension or renovation?",
+ "areas": [
+  "Bingley",
+  "Ilkley",
+  "Shipley",
+  "Baildon",
+  "Menston",
+  "Bradford",
+  "Leeds",
+  "Skipton"
+ ],
+ "legal": "Liberty Design & Build Ltd",
+ "address": "Bingley, West Yorkshire",
+ "stats": [
+  [
+   "25+",
+   "years' experience"
+  ],
+  [
+   "26",
+   "Which? reviews"
+  ],
+  [
+   "5.0",
+   "average rating"
+  ]
+ ]
+}
