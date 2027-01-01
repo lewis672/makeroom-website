@@ -6,12 +6,13 @@
   function val(n){var el=f.elements[n];return el?String(el.value||'').trim():''}
   f.addEventListener('submit',function(e){
     e.preventDefault()
-    var name=val('name'),email=val('email'),company=val('company'),site=val('site'),notes=val('message')
+    var name=val('name'),email=val('email'),company=val('company'),phone=val('phone'),site=val('site'),notes=val('message')
     if(!name){say('Please add your name.',1);f.elements.name.focus();return}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){say('Please check your email address.',1);f.elements.email.focus();return}
     if(f.elements.company&&f.elements.company.required&&!company){say('Please add your business name.',1);f.elements.company.focus();return}
     var msg=f.elements.site?('Website preview request.'+(site?' Current website: '+site+'.':' No current website given.')+(notes?' Notes: '+notes:'')):notes
     if(!msg){say('Please tell me a little about what you need.',1);f.elements.message.focus();return}
+    if(phone)msg+=' Phone: '+phone+'.'
     var body=new URLSearchParams({name:name,email:email,company:company,message:msg,website:val('website'),page:location.href})
     btn.disabled=true;say('Sending…')
     fetch(HOOK,{method:'POST',mode:'no-cors',body:body}).then(function(){
